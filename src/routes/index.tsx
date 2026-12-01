@@ -139,7 +139,7 @@ function Index() {
         <Particles />
         <div className="relative z-10 mx-auto max-w-4xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-card/60 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-accent-foreground backdrop-blur">
-            <span className="h-2 w-2 rounded-full bg-earth" /> Server online · Java & Bedrock
+            <span className="h-2 w-2 rounded-full bg-earth" /> {online === "Offline" ? "Server offline" : `${online} jucători online`} · Java & Bedrock
           </span>
           <h1 className="mt-6 font-display text-6xl font-black leading-[0.95] tracking-tight sm:text-8xl">
             INTRĂ ÎN <span className="text-gradient">VOID</span>
